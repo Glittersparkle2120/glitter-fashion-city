@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glitter Fashion City</title>
+<style>
+body{font-family:Arial;text-align:center;background:#ffe6f7;padding:20px}
+h1{color:#ff1493}
+#girl{font-size:120px;margin:20px}
+button{background:#ff69b4;color:white;border:none;padding:15px 25px;margin:8px;border-radius:30px;font-size:18px}
+</style>
+</head>
+<body>
+<h1>✨ Glitter Fashion City ✨</h1>
+<p>Tekan button untuk tukar baju!</p>
+<div id="girl">👗</div>
+<button onclick="tukar('👗')">Dress</button>
+<button onclick="tukar('👑')">Crown</button>
+<button onclick="tukar('👜')">Bag</button>
+<button onclick="tukar('👠')">Heels</button>
+<button onclick="tukar('💄')">Lipstick</button>
+<script>
+function tukar(x){document.getElementById('girl').innerText=x}
+</script>
+</body>
+</html>
